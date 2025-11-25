@@ -1,0 +1,72 @@
+{
+    "Baller1": {
+        "unlocked": [
+            "classic_mode",
+            "first_game"
+        ],
+        "unlocked_at": {
+            "first_game": "2025-11-22T19:17:13.615937",
+            "classic_mode": "2025-11-22T19:17:13.615957"
+        }
+    },
+    "FerdiBallerSuiii": {
+        "unlocked": [
+            "custom_mode",
+            "first_game",
+            "classic_mode"
+        ],
+        "unlocked_at": {
+            "first_game": "2025-11-23T15:16:15.235609",
+            "classic_mode": "2025-11-23T15:16:15.235625",
+            "custom_mode": "2025-11-23T15:21:23.080642"
+        }
+    },
+    "MichaelBalack": {
+        "unlocked": [
+            "custom_mode",
+            "first_game"
+        ],
+        "unlocked_at": {
+            "first_game": "2025-11-23T15:25:31.609786",
+            "custom_mode": "2025-11-23T15:25:31.609798"
+        }
+    },
+    "HansJoergButt": {
+        "unlocked": [
+            "accuracy_90",
+            "accuracy_80",
+            "first_game",
+            "classic_mode",
+            "streak_5"
+        ],
+        "unlocked_at": {
+            "first_game": "2025-11-23T21:07:04.976873",
+            "accuracy_80": "2025-11-23T21:07:04.976894",
+            "accuracy_90": "2025-11-23T21:07:04.976900",
+            "classic_mode": "2025-11-23T21:07:04.976904",
+            "streak_5": "2025-11-23T21:28:46.706391"
+        }
+    },
+    "baller3": {
+        "unlocked": [
+            "first_game",
+            "classic_mode"
+        ],
+        "unlocked_at": {
+            "first_game": "2025-11-24T13:12:47.633614",
+            "classic_mode": "2025-11-24T13:12:47.633625"
+        }
+    },
+    "Metzelder123": {
+        "unlocked": [
+            "first_game",
+            "streak_5",
+            "classic_mode"
+        ],
+        "unlocked_at": {
+            "streak_5": "2025-11-24T22:57:52.392348",
+            "first_game": "2025-11-24T22:57:52.392353",
+            "classic_mode": "2025-11-24T22:57:52.392354"
+        }
+    }
+}
